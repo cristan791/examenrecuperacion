@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Examen PokeAPI - Segunda Instancia</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Examen PokeAPI — Implementación (HTML/CSS/JS puro)</h1>
+    <div class="controls">
+      <label class="small">Tipo:
+        <select id="typeSelect"><option value="all">Todos</option></select>
+      </label>
+      <label class="small">Ordenar:
+        <select id="sortSelect"><option value="id">ID</option><option value="name">Nombre</option></select>
+      </label>
+      <label class="small">Buscar:
+        <input id="search" placeholder="nombre o id" />
+      </label>
+      <button id="showFavs">Favoritos</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="status" class="small">Cargando...</div>
+    <div class="grid" id="pokemonGrid" aria-live="polite"></div>
+    <footer>
+      <button id="prevBtn">Anterior</button>
+      <span id="pageInfo" class="small">Página</span>
+      <button id="nextBtn">Siguiente</button>
+    </footer>
+  </main>
+
+  <div class="modal-backdrop" id="backdrop" role="dialog" aria-hidden="true">
+    <div class="modal" role="document">
+      <button class="close" id="closeModal">Cerrar ✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
